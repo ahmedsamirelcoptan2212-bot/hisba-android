@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">حِسبة</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_reports">التحليل والتقارير</string>
+    <string name="nav_settings">الإعدادات</string>
+</resources>
