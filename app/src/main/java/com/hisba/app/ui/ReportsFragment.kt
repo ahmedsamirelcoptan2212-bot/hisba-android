@@ -174,13 +174,9 @@ class ReportsFragment : Fragment() {
         }
 
         tvMonthComparison.text = buildString {
-            append("الشهر ده (أول ${currentCycle.elapsedDays} يوم): ${NumberFormatters.money(totalCurrent)}
-")
-            append("الشهر اللي فات (أول $comparableDays يوم): ${NumberFormatters.money(prevSamePeriodSpent)}
-")
-            append("إجمالي الشهر اللي فات كله: ${NumberFormatters.money(totalPrev)}
-
-")
+            append("الشهر ده (أول ${currentCycle.elapsedDays} يوم): ${NumberFormatters.money(totalCurrent)}\n")
+            append("الشهر اللي فات (أول $comparableDays يوم): ${NumberFormatters.money(prevSamePeriodSpent)}\n")
+            append("إجمالي الشهر اللي فات كله: ${NumberFormatters.money(totalPrev)}\n\n")
             append(samePeriodLine)
         }
         tvMonthComparisonNote.text = "المقارنة مبنية على المصاريف الفعلية المسجلة فقط بدون أي توقعات."
@@ -206,8 +202,7 @@ class ReportsFragment : Fragment() {
         tvSalaryHistory.text = if (historyLines.isEmpty()) {
             "لسه مفيش دورات سابقة متسجلة. مع مرور الشهور هيظهر هنا المرتب كفاك كام يوم في كل دورة."
         } else {
-            historyLines.joinToString("
-")
+            historyLines.joinToString("\n")
         }
     }
 }
