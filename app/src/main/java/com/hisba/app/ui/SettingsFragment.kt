@@ -73,10 +73,8 @@ class SettingsFragment : Fragment() {
     private fun updatePreview() {
         val cycle = CycleCalculator.getCurrentCycle(prefs.payday)
         tvSettingsCyclePreview.text =
-            "الدورة الحالية: من ${cycle.startLabel} لحد ${cycle.endLabel}
-" +
-            "طول الدورة: ${cycle.totalDays} يوم
-" +
+            "الدورة الحالية: من ${cycle.startLabel} لحد ${cycle.endLabel}\n" +
+            "طول الدورة: ${cycle.totalDays} يوم\n" +
             "إنت دلوقتي في اليوم رقم ${cycle.elapsedDays} • فاضل ${cycle.remainingDays} يوم"
     }
 }
